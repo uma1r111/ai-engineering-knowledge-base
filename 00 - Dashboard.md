@@ -43,11 +43,6 @@ My personal technical knowledge base for becoming a stronger AI Software Enginee
 5. Document what I learned.
     
 
-## Weekly Reviews
-
-- [[Weekly Review]]
-    
-
 ## Experiments and Projects
 
 - [[Experiments and Projects]]
