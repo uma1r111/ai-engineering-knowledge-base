@@ -4,26 +4,24 @@ My personal technical knowledge base for becoming a stronger AI Software Enginee
 
 ## Learning Pillars
 
-- [[01 - AI Fundamentals]]
+- [[01 - AI and Agentic Systems]]
     
-- [[02 - Agentic AI]]
+- [[02 - RAG and Search]]
     
-- [[03 - RAG and Search]]
+- [[03 - Microsoft AI Ecosystem]]
     
-- [[04 - Microsoft AI Ecosystem]]
+- [[04 - Data Engineering]]
     
-- [[05 - Data Engineering]]
+- [[05 - MLOps and Infrastructure]]
     
-- [[06 - MLOps and Infrastructure]]
-    
-- [[07 - System Design]]
+- [[06 - System Design]]
     
 
 ## Current Focus
 
 - Deepen understanding of LangGraph and agentic AI.
     
-- Explore Microsoft Azure AI Foundry.
+- Explore Microsoft Ecosystem.
     
 - Understand MCP architecture and implementations.
     
