@@ -45,4 +45,4 @@ My personal technical knowledge base for becoming a stronger AI Software Enginee
 
 ## Experiments and Projects
 
-- [[Experiments and Projects]]
+- [[07 - Experiments and Projects]]
