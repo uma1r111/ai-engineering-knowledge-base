@@ -12,10 +12,10 @@ My personal technical knowledge base for becoming a stronger AI Software Enginee
     
 - [[04 - Data Engineering]]
     
-- [[05 - MLOps and Infrastructure]]
+- [[05 - Infrastructure]]
     
 - [[06 - System Design]]
-    
+
 
 ## Current Focus
 
@@ -41,7 +41,7 @@ My personal technical knowledge base for becoming a stronger AI Software Enginee
 4. Understand its trade-offs.
     
 5. Document what I learned.
-    
+
 
 ## Experiments and Projects
 
