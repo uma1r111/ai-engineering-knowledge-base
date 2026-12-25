@@ -82,4 +82,4 @@ Purview has a native Azure Blob Storage scanning connector.
 ## Related Topics
 [[Data Loss Prevention (DLP)]]
 [[Microsoft Purview]]
-[[Sensitivity Labels]]
+[[Purview Sensitivity Labels]]

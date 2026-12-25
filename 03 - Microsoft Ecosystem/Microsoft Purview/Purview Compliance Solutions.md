@@ -58,5 +58,5 @@ Helps organizations declare important information as official records.
 ## Related Topics
 [[Data Loss Prevention (DLP)]]
 [[Microsoft Purview]]
-[[Sensitivity Labels]]
-[[Data Lifecycle Management]]
+[[Purview Sensitivity Labels]]
+[[Purview Data Lifecycle Management]]
